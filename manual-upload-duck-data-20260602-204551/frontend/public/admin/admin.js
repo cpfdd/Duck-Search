@@ -1,5 +1,5 @@
 (function () {
-  var API_BASE = (localStorage.getItem("duckAdminApiBase") || "http://127.0.0.1:8010").replace(/\/$/, "");
+  var API_BASE = (localStorage.getItem("duckAdminApiBase") || "http://127.0.0.1:8000").replace(/\/$/, "");
   var TOKEN_KEY = "duck-search-admin-token";
   var DEFAULT_CENTER = { latitude: 30.67, longitude: 114.42 };
   var state = {
@@ -453,8 +453,8 @@
   function initMap() {
     if (state.map || !window.L) return;
     state.map = L.map("admin-map", { center: [DEFAULT_CENTER.latitude, DEFAULT_CENTER.longitude], zoom: 10 });
-    L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
-      attribution: "© OpenStreetMap contributors",
+    L.tileLayer("https://webrd01.is.autonavi.com/appmaptile?lang=zh_cn&size=1&scale=1&style=8&x={x}&y={y}&z={z}", {
+      attribution: "© 高德地图",
       maxZoom: 18
     }).addTo(state.map);
     state.layer = L.layerGroup().addTo(state.map);

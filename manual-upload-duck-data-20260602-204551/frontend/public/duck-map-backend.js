@@ -1,5 +1,5 @@
 (function () {
-  var API_BASE = (window.DUCK_API_BASE || "http://127.0.0.1:8010").replace(/\/$/, "");
+  var API_BASE = (window.DUCK_API_BASE || "http://127.0.0.1:8000").replace(/\/$/, "");
   var POINT_TYPE_LABELS = {
     duck_origin: "事件起点",
     duck_sighting: "目击线索",

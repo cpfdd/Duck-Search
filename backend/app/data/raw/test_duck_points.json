@@ -1,0 +1,32 @@
+[
+  {
+    "point_id": "duck_20260602121549_a147f0",
+    "title": "New verified sighting",
+    "description": "A field team verified a cluster of ducks.",
+    "latitude": 30.7123,
+    "longitude": 114.4567,
+    "status": "verified",
+    "visibility": "published",
+    "event_time": "2026-06-01T09:00:00Z",
+    "location_text": "Wuhan riverbank",
+    "point_type": "duck_sighting",
+    "news": [
+      {
+        "news_id": "news_duck_20260602121549_a147f0_01_6dbd",
+        "source_name": "Local desk",
+        "url": "https://example.com/duck-updated",
+        "published_at": "2026-06-01T11:00:00Z",
+        "summary": "Updated field confirmation."
+      },
+      {
+        "news_id": "news_duck_20260602121549_a147f0_02_ac73",
+        "source_name": "Second source",
+        "url": "https://example.com/duck-second",
+        "published_at": "2026-06-01T11:30:00Z",
+        "summary": "Second confirmation source."
+      }
+    ],
+    "created_at": "2026-06-02T12:15:49Z",
+    "updated_at": "2026-06-02T12:15:49Z"
+  }
+]

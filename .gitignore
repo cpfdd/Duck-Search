@@ -1,42 +1,19 @@
-.DS_Store
-Thumbs.db
-
-# Python
-__pycache__/
-*.py[cod]
-.pytest_cache/
-pytest-cache-files-*/
-.pytest-tmp/
-pytest_tmp/
-.ruff_cache/
-.mypy_cache/
-.venv/
-venv/
-env/
-*.egg-info/
-
-# Node
+# Build and Release Folders
+bin-debug/
+bin-release/
+[Oo]bj/
+[Bb]in/
 node_modules/
-dist/
-build/
-.vite/
-coverage/
+.venv/
+# Other files and folders
+.settings/
 
-# Local config
-.env
-.env.*
-!.env.example
-.tmp/
-.npm-cache/
-*.log
-logs/
+# Executables
+*.swf
+*.air
+*.ipa
+*.apk
 
-# Data outputs
-backend/app/data/raw/
-backend/app/data/exports/
-*.sqlite
-*.db
-
-# IDE
-.idea/
-.vscode/
+# Project files, i.e. `.project`, `.actionScriptProperties` and `.flexProperties`
+# should NOT be excluded as they contain compiler settings and other important
+# information for Eclipse / Flash Builder.
