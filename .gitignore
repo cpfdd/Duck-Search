@@ -1,0 +1,42 @@
+.DS_Store
+Thumbs.db
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+pytest-cache-files-*/
+.pytest-tmp/
+pytest_tmp/
+.ruff_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+*.egg-info/
+
+# Node
+node_modules/
+dist/
+build/
+.vite/
+coverage/
+
+# Local config
+.env
+.env.*
+!.env.example
+.tmp/
+.npm-cache/
+*.log
+logs/
+
+# Data outputs
+backend/app/data/raw/
+backend/app/data/exports/
+*.sqlite
+*.db
+
+# IDE
+.idea/
+.vscode/

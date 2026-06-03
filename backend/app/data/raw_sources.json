@@ -1,0 +1,47 @@
+[
+  {
+    "raw_id": "raw_demo_20260521_0001",
+    "source_name": "Demo Maritime Watch",
+    "source_type": "shipping",
+    "url": "https://example.com/demo/raw/red-sea-small-craft",
+    "title": "Merchant vessel reports small craft approach near Bab al-Mandab",
+    "body": "At 08:30 UTC, a merchant vessel transiting near Bab al-Mandab reported two small craft approaching within close range. The vessel increased speed, the embarked security team showed weapons, and the small craft departed. The vessel continued toward the Red Sea traffic corridor.",
+    "language": "en",
+    "published_at": "2026-05-21T08:30:00Z",
+    "crawled_at": "2026-05-21T08:42:00Z",
+    "raw_metadata": {
+      "review_status": "needs_annotation",
+      "demo_scope": "source_to_candidate_pipeline"
+    }
+  },
+  {
+    "raw_id": "raw_demo_20260521_0002",
+    "source_name": "Demo Port Operations Bulletin",
+    "source_type": "shipping",
+    "url": "https://example.com/demo/raw/djibouti-port-delay",
+    "title": "Djibouti Port reports berth delays after cargo diversion",
+    "body": "Djibouti Port operators reported container berth delays of four days after additional Red Sea cargo diversion increased terminal congestion. Yard utilization remains elevated and inland freight dispatch is under review.",
+    "language": "en",
+    "published_at": "2026-05-21T06:15:00Z",
+    "crawled_at": "2026-05-21T06:31:00Z",
+    "raw_metadata": {
+      "review_status": "needs_annotation",
+      "demo_scope": "source_to_candidate_pipeline"
+    }
+  },
+  {
+    "raw_id": "raw_demo_20260521_0003",
+    "source_name": "Demo Energy Infrastructure Wire",
+    "source_type": "news",
+    "url": "https://example.com/demo/raw/gulf-coast-lng",
+    "title": "Explosion reported at Gulf Coast LNG facility",
+    "body": "Industrial safety monitors reported an explosion at a Gulf Coast LNG facility at 10:55 UTC. Operators said production impact was under assessment and no wider pipeline disruption had been confirmed.",
+    "language": "en",
+    "published_at": "2026-05-21T10:55:00Z",
+    "crawled_at": "2026-05-21T11:10:00Z",
+    "raw_metadata": {
+      "review_status": "needs_annotation",
+      "demo_scope": "source_to_candidate_pipeline"
+    }
+  }
+]

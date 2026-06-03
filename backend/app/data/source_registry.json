@@ -1,0 +1,17 @@
+[
+  {
+    "source_id": "src_gdacs_rss",
+    "name": "GDACS RSS Alerts",
+    "source_type": "rss",
+    "connector": "gdacs_rss",
+    "url": "https://www.gdacs.org/xml/rss.xml",
+    "enabled": true,
+    "default_query": null,
+    "update_frequency": "manual",
+    "automation_status": "scheduled_ready",
+    "reliability_tier": "medium",
+    "human_review_required": true,
+    "automation_notes": "Approved for scheduled execution once the operator intentionally changes update_frequency from manual to hourly or daily.",
+    "notes": "Public near-real-time natural disaster alert RSS feed used as the first low-risk real source connector."
+  }
+]

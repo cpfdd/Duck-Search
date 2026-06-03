@@ -1,0 +1,907 @@
+[
+  {
+    "object_id": "obj_demo_black_sea_shipping",
+    "label": "Black Sea Shipping",
+    "object_type": "corridor",
+    "aliases": [
+      "Black Sea Shipping",
+      "black_sea_shipping"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'black_sea_shipping'.",
+    "first_seen_at": "2026-05-21T04:40:00Z",
+    "last_seen_at": "2026-05-21T04:40:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "infrastructure"
+      ],
+      "event_types": [
+        "explosion"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_border_area",
+    "label": "Border Area",
+    "object_type": "conflict_zone",
+    "aliases": [
+      "Border Area",
+      "border_area"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'border_area'.",
+    "first_seen_at": "2026-05-20T22:30:00Z",
+    "last_seen_at": "2026-05-20T23:55:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "conflict"
+      ],
+      "event_types": [
+        "ground_clash"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_canal",
+    "label": "Canal",
+    "object_type": "corridor",
+    "aliases": [
+      "Canal",
+      "canal"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'canal'.",
+    "first_seen_at": "2026-05-19T16:40:00Z",
+    "last_seen_at": "2026-05-19T16:40:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_civilian_infrastructure",
+    "label": "Civilian Infrastructure",
+    "object_type": "facility",
+    "aliases": [
+      "Civilian Infrastructure",
+      "civilian_infrastructure"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'civilian_infrastructure'.",
+    "first_seen_at": "2026-05-21T02:10:00Z",
+    "last_seen_at": "2026-05-21T03:20:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "conflict"
+      ],
+      "event_types": [
+        "airstrike",
+        "missile_strike"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_coastal_area",
+    "label": "Coastal Area",
+    "object_type": "weather_system",
+    "aliases": [
+      "Coastal Area",
+      "coastal_area"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'coastal_area'.",
+    "first_seen_at": "2026-05-19T20:00:00Z",
+    "last_seen_at": "2026-05-20T06:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "hurricane"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_commercial_vessels",
+    "label": "Commercial Vessels",
+    "object_type": "vessel",
+    "aliases": [
+      "Commercial Vessels",
+      "commercial_vessels"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'commercial_vessels'.",
+    "first_seen_at": "2026-05-21T07:50:00Z",
+    "last_seen_at": "2026-05-21T07:50:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "conflict"
+      ],
+      "event_types": [
+        "missile_strike"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_conflict_zone",
+    "label": "Conflict Zone",
+    "object_type": "conflict_zone",
+    "aliases": [
+      "Conflict Zone",
+      "conflict_zone"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'conflict_zone'.",
+    "first_seen_at": "2026-05-20T23:55:00Z",
+    "last_seen_at": "2026-05-21T03:20:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 3,
+      "categories": [
+        "conflict"
+      ],
+      "event_types": [
+        "airstrike",
+        "ground_clash",
+        "missile_strike"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_container_terminal",
+    "label": "Container Terminal",
+    "object_type": "port",
+    "aliases": [
+      "Container Terminal",
+      "container_terminal"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'container_terminal'.",
+    "first_seen_at": "2026-05-19T14:05:00Z",
+    "last_seen_at": "2026-05-20T21:40:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 3,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "port_closure",
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_container_vessels",
+    "label": "Container Vessels",
+    "object_type": "vessel",
+    "aliases": [
+      "Container Vessels",
+      "container_vessels"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'container_vessels'.",
+    "first_seen_at": "2026-05-20T19:20:00Z",
+    "last_seen_at": "2026-05-20T19:20:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_copper_supply_chain",
+    "label": "Copper Supply Chain",
+    "object_type": "logistics_node",
+    "aliases": [
+      "Copper Supply Chain",
+      "copper_supply_chain"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'copper_supply_chain'.",
+    "first_seen_at": "2026-05-19T08:25:00Z",
+    "last_seen_at": "2026-05-19T18:15:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "flood",
+        "wildfire"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_energy",
+    "label": "Energy",
+    "object_type": "energy_asset",
+    "aliases": [
+      "Energy",
+      "energy"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'energy'.",
+    "first_seen_at": "2026-05-19T10:55:00Z",
+    "last_seen_at": "2026-05-20T16:25:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 4,
+      "categories": [
+        "disaster",
+        "infrastructure",
+        "maritime"
+      ],
+      "event_types": [
+        "explosion",
+        "hurricane",
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_european_supply_chain",
+    "label": "European Supply Chain",
+    "object_type": "logistics_node",
+    "aliases": [
+      "European Supply Chain",
+      "european_supply_chain"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'european_supply_chain'.",
+    "first_seen_at": "2026-05-19T14:05:00Z",
+    "last_seen_at": "2026-05-19T14:05:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "port_closure"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_exports",
+    "label": "Exports",
+    "object_type": "port",
+    "aliases": [
+      "Exports",
+      "exports"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'exports'.",
+    "first_seen_at": "2026-05-19T10:55:00Z",
+    "last_seen_at": "2026-05-19T10:55:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "infrastructure"
+      ],
+      "event_types": [
+        "explosion"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_frontline",
+    "label": "Frontline",
+    "object_type": "conflict_zone",
+    "aliases": [
+      "Frontline",
+      "frontline"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'frontline'.",
+    "first_seen_at": "2026-05-20T22:30:00Z",
+    "last_seen_at": "2026-05-20T22:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "conflict"
+      ],
+      "event_types": [
+        "ground_clash"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_grain_export",
+    "label": "Grain Export",
+    "object_type": "port",
+    "aliases": [
+      "Grain Export",
+      "grain_export"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'grain_export'.",
+    "first_seen_at": "2026-05-20T20:30:00Z",
+    "last_seen_at": "2026-05-21T04:40:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "infrastructure",
+        "maritime"
+      ],
+      "event_types": [
+        "explosion",
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_grain_logistics",
+    "label": "Grain Logistics",
+    "object_type": "logistics_node",
+    "aliases": [
+      "Grain Logistics",
+      "grain_logistics"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'grain_logistics'.",
+    "first_seen_at": "2026-05-19T23:20:00Z",
+    "last_seen_at": "2026-05-19T23:20:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "flood"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_gulf_of_aden_corridor",
+    "label": "Gulf Of Aden Corridor",
+    "object_type": "corridor",
+    "aliases": [
+      "Gulf Of Aden Corridor",
+      "gulf_of_aden_corridor"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'gulf_of_aden_corridor'.",
+    "first_seen_at": "2026-05-20T18:10:00Z",
+    "last_seen_at": "2026-05-21T06:10:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "vessel_attack"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_industrial_facility",
+    "label": "Industrial Facility",
+    "object_type": "facility",
+    "aliases": [
+      "Industrial Facility",
+      "industrial_facility"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'industrial_facility'.",
+    "first_seen_at": "2026-05-20T12:35:00Z",
+    "last_seen_at": "2026-05-20T12:35:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "infrastructure"
+      ],
+      "event_types": [
+        "explosion"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_infrastructure",
+    "label": "Infrastructure",
+    "object_type": "facility",
+    "aliases": [
+      "Infrastructure",
+      "infrastructure"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'infrastructure'.",
+    "first_seen_at": "2026-05-20T17:45:00Z",
+    "last_seen_at": "2026-05-20T17:45:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "infrastructure"
+      ],
+      "event_types": [
+        "explosion"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_insurance",
+    "label": "Insurance",
+    "object_type": "market_topic",
+    "aliases": [
+      "Insurance",
+      "insurance"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'insurance'.",
+    "first_seen_at": "2026-05-20T04:10:00Z",
+    "last_seen_at": "2026-05-20T20:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 3,
+      "categories": [
+        "disaster",
+        "maritime"
+      ],
+      "event_types": [
+        "hurricane",
+        "shipping_disruption",
+        "wildfire"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_lng",
+    "label": "LNG",
+    "object_type": "energy_asset",
+    "aliases": [
+      "LNG",
+      "lng"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'lng'.",
+    "first_seen_at": "2026-05-19T10:55:00Z",
+    "last_seen_at": "2026-05-19T10:55:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "infrastructure"
+      ],
+      "event_types": [
+        "explosion"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_logistics",
+    "label": "Logistics",
+    "object_type": "logistics_node",
+    "aliases": [
+      "Logistics",
+      "logistics"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'logistics'.",
+    "first_seen_at": "2026-05-20T08:00:00Z",
+    "last_seen_at": "2026-05-20T08:00:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "flood"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_maritime_insurance",
+    "label": "Maritime Insurance",
+    "object_type": "market_topic",
+    "aliases": [
+      "Maritime Insurance",
+      "maritime_insurance"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'maritime_insurance'.",
+    "first_seen_at": "2026-05-21T08:30:00Z",
+    "last_seen_at": "2026-05-21T08:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "vessel_attack"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_mining",
+    "label": "Mining",
+    "object_type": "logistics_node",
+    "aliases": [
+      "Mining",
+      "mining"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'mining'.",
+    "first_seen_at": "2026-05-19T08:25:00Z",
+    "last_seen_at": "2026-05-19T18:15:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "flood",
+        "wildfire"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_naval_operations",
+    "label": "Naval Operations",
+    "object_type": "unknown",
+    "aliases": [
+      "Naval Operations",
+      "naval_operations"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'naval_operations'.",
+    "first_seen_at": "2026-05-20T15:15:00Z",
+    "last_seen_at": "2026-05-20T15:15:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_oil_shipping",
+    "label": "Oil Shipping",
+    "object_type": "energy_asset",
+    "aliases": [
+      "Oil Shipping",
+      "oil_shipping"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'oil_shipping'.",
+    "first_seen_at": "2026-05-20T16:25:00Z",
+    "last_seen_at": "2026-05-20T16:25:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_port",
+    "label": "Port",
+    "object_type": "port",
+    "aliases": [
+      "Port",
+      "port"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'port'.",
+    "first_seen_at": "2026-05-19T14:05:00Z",
+    "last_seen_at": "2026-05-21T05:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 5,
+      "categories": [
+        "infrastructure",
+        "maritime"
+      ],
+      "event_types": [
+        "explosion",
+        "port_closure"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_ports",
+    "label": "Ports",
+    "object_type": "port",
+    "aliases": [
+      "Ports",
+      "ports"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'ports'.",
+    "first_seen_at": "2026-05-19T20:00:00Z",
+    "last_seen_at": "2026-05-20T06:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "hurricane"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_power_grid",
+    "label": "Power Grid",
+    "object_type": "energy_asset",
+    "aliases": [
+      "Power Grid",
+      "power_grid"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'power_grid'.",
+    "first_seen_at": "2026-05-20T17:45:00Z",
+    "last_seen_at": "2026-05-20T17:45:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "infrastructure"
+      ],
+      "event_types": [
+        "explosion"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_power_lines",
+    "label": "Power Lines",
+    "object_type": "energy_asset",
+    "aliases": [
+      "Power Lines",
+      "power_lines"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'power_lines'.",
+    "first_seen_at": "2026-05-20T04:10:00Z",
+    "last_seen_at": "2026-05-20T04:10:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "wildfire"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_rail",
+    "label": "Rail",
+    "object_type": "transport_route",
+    "aliases": [
+      "Rail",
+      "rail"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'rail'.",
+    "first_seen_at": "2026-05-19T23:20:00Z",
+    "last_seen_at": "2026-05-19T23:20:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "flood"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_red_sea_corridor",
+    "label": "Red Sea Corridor",
+    "object_type": "corridor",
+    "aliases": [
+      "Red Sea Corridor",
+      "red_sea_corridor"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'red_sea_corridor'.",
+    "first_seen_at": "2026-05-21T05:30:00Z",
+    "last_seen_at": "2026-05-21T08:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "port_closure",
+        "vessel_attack"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_roads",
+    "label": "Roads",
+    "object_type": "transport_route",
+    "aliases": [
+      "Roads",
+      "roads"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'roads'.",
+    "first_seen_at": "2026-05-19T08:25:00Z",
+    "last_seen_at": "2026-05-20T08:00:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 4,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "flood",
+        "wildfire"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_shipping",
+    "label": "Shipping",
+    "object_type": "transport_route",
+    "aliases": [
+      "Shipping",
+      "shipping"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'shipping'.",
+    "first_seen_at": "2026-05-19T16:40:00Z",
+    "last_seen_at": "2026-05-21T08:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 11,
+      "categories": [
+        "conflict",
+        "maritime"
+      ],
+      "event_types": [
+        "missile_strike",
+        "port_closure",
+        "shipping_disruption",
+        "vessel_attack"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_suez_corridor",
+    "label": "Suez Corridor",
+    "object_type": "corridor",
+    "aliases": [
+      "Suez Corridor",
+      "suez_corridor"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'suez_corridor'.",
+    "first_seen_at": "2026-05-20T19:20:00Z",
+    "last_seen_at": "2026-05-20T19:20:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_supply_chain",
+    "label": "Supply Chain",
+    "object_type": "logistics_node",
+    "aliases": [
+      "Supply Chain",
+      "supply_chain"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'supply_chain'.",
+    "first_seen_at": "2026-05-19T16:40:00Z",
+    "last_seen_at": "2026-05-20T13:00:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 3,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "port_closure",
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_tankers",
+    "label": "Tankers",
+    "object_type": "vessel",
+    "aliases": [
+      "Tankers",
+      "tankers"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'tankers'.",
+    "first_seen_at": "2026-05-20T16:25:00Z",
+    "last_seen_at": "2026-05-21T05:30:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 2,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "port_closure",
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_warehouses",
+    "label": "Warehouses",
+    "object_type": "logistics_node",
+    "aliases": [
+      "Warehouses",
+      "warehouses"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'warehouses'.",
+    "first_seen_at": "2026-05-20T08:00:00Z",
+    "last_seen_at": "2026-05-20T08:00:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "flood"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_weather_routing",
+    "label": "Weather Routing",
+    "object_type": "weather_system",
+    "aliases": [
+      "Weather Routing",
+      "weather_routing"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'weather_routing'.",
+    "first_seen_at": "2026-05-20T11:25:00Z",
+    "last_seen_at": "2026-05-20T11:25:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "maritime"
+      ],
+      "event_types": [
+        "shipping_disruption"
+      ]
+    }
+  },
+  {
+    "object_id": "obj_demo_wildland_urban_interface",
+    "label": "Wildland Urban Interface",
+    "object_type": "weather_system",
+    "aliases": [
+      "Wildland Urban Interface",
+      "wildland_urban_interface"
+    ],
+    "description": "MVP demo object derived from affected_objects label 'wildland_urban_interface'.",
+    "first_seen_at": "2026-05-20T04:10:00Z",
+    "last_seen_at": "2026-05-20T04:10:00Z",
+    "metadata": {
+      "derived_from": "sample_events.affected_objects",
+      "source_event_count": 1,
+      "categories": [
+        "disaster"
+      ],
+      "event_types": [
+        "wildfire"
+      ]
+    }
+  }
+]

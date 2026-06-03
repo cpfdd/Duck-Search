@@ -1,0 +1,14 @@
+[
+  {
+    "raw_id": "raw_demo_20260521_0002",
+    "status": "rejected",
+    "reason": "Demo rejection: port delay claim remains useful as raw evidence but should not enter the timeline without another source.",
+    "decided_at": "2026-05-23T00:00:00Z"
+  },
+  {
+    "raw_id": "raw_demo_20260521_0003",
+    "status": "accepted",
+    "reason": "Demo acceptance: candidate is structured enough to prove timeline promotion.",
+    "decided_at": "2026-05-23T00:00:00Z"
+  }
+]

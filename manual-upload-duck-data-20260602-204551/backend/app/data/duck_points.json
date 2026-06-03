@@ -1,0 +1,209 @@
+[
+  {
+    "point_id": "duck_20260602095201_ab959b",
+    "title": "找到一堆一堆鸭子",
+    "description": "123",
+    "latitude": 30.178373,
+    "longitude": 112.873841,
+    "status": "unverified",
+    "visibility": "hidden",
+    "event_time": "2026-06-02T09:51:00.000Z",
+    "location_text": "123",
+    "point_type": "duck_sighting",
+    "news": [
+      {
+        "news_id": "news_duck_20260602095201_ab959b_01_e143",
+        "source_name": "123",
+        "url": "123",
+        "published_at": "2026-06-02T09:51:00.000Z",
+        "summary": "123"
+      }
+    ],
+    "created_at": "2026-06-02T09:52:01Z",
+    "updated_at": "2026-06-02T12:28:06Z"
+  },
+  {
+    "point_id": "duck_20260602095036_d00d86",
+    "title": "123",
+    "description": "123",
+    "latitude": 30.669662,
+    "longitude": 114.228119,
+    "status": "unverified",
+    "visibility": "hidden",
+    "event_time": "2026-06-02T09:50:00.000Z",
+    "location_text": "123",
+    "point_type": "duck_sighting",
+    "news": [
+      {
+        "news_id": "news_duck_20260602095036_d00d86_01_7025",
+        "source_name": "213",
+        "url": "123",
+        "published_at": "2026-06-02T09:50:00.000Z",
+        "summary": "1223"
+      }
+    ],
+    "created_at": "2026-06-02T09:50:36Z",
+    "updated_at": "2026-06-02T12:29:13Z"
+  },
+  {
+    "point_id": "duck_20260602094201_d275a2",
+    "title": "找到一堆鸭子",
+    "description": "测试用例",
+    "latitude": 30.87394,
+    "longitude": 113.890231,
+    "status": "unverified",
+    "visibility": "hidden",
+    "event_time": "2026-06-02T09:41:00.000Z",
+    "location_text": "asdasdasdasda",
+    "point_type": "duck_sighting",
+    "news": [
+      {
+        "news_id": "news_duck_20260602094201_d275a2_01_206f",
+        "source_name": "asdasdas",
+        "url": "dadsadas",
+        "published_at": "2026-06-02T09:41:00.000Z",
+        "summary": "dasdas"
+      }
+    ],
+    "created_at": "2026-06-02T09:42:01Z",
+    "updated_at": "2026-06-02T12:04:06Z"
+  },
+  {
+    "point_id": "evt_duck_recovered",
+    "title": "已找回 2000 余只麻鸭",
+    "description": "多地热心群众、巡护队与公安消防联动后，截至 5 月 30 日已找回 2000 余只走失麻鸭。这一进展用于说明回收工作持续有效，但不代表单一具体点位。",
+    "latitude": 30.353916,
+    "longitude": 113.851475,
+    "status": "verified",
+    "visibility": "hidden",
+    "event_time": "2026-05-30T08:00:00.000Z",
+    "location_text": "武汉及沿江多地",
+    "point_type": "recovery_progress",
+    "news": [
+      {
+        "news_id": "news_evt_duck_recovered_01",
+        "source_name": "新华社公开报道",
+        "url": "https://www.news.cn/politics/20260531/ee86b197bf3942cba6358df4f5a78ffd/c.html",
+        "published_at": "2026-05-30T10:00:00.000Z",
+        "summary": "公开报道提到多地协作找回部分走失麻鸭，搜索和回收工作仍在持续。"
+      }
+    ],
+    "created_at": "2026-06-01T00:00:00Z",
+    "updated_at": "2026-06-02T12:27:55Z"
+  },
+  {
+    "point_id": "evt_duck_chizhou_single",
+    "title": "安徽池州江段发现高度相似落单鸭",
+    "description": "5 月 29 日下午，安徽池州贵池区长江江段巡护人员发现一只毛色、外形与武汉走失麻鸭高度相似的落单鸭，说明鸭群可能出现下游扩散。",
+    "latitude": 30.668,
+    "longitude": 117.495,
+    "status": "unverified",
+    "visibility": "published",
+    "event_time": "2026-05-29T15:30:00Z",
+    "location_text": "安徽池州贵池区长江江段",
+    "point_type": "public_report",
+    "news": [
+      {
+        "news_id": "news_evt_duck_chizhou_single_01",
+        "source_name": "新华社公开报道",
+        "url": "https://m.sohu.com/a/1029571944_121284943",
+        "published_at": "2026-05-29T18:00:00Z",
+        "summary": "下游巡护人员报告发现一只疑似走失麻鸭，等待进一步核验。"
+      }
+    ],
+    "created_at": "2026-06-01T00:00:00Z",
+    "updated_at": "2026-06-01T00:00:00Z"
+  },
+  {
+    "point_id": "evt_duck_happy_bay",
+    "title": "幸福湾朱家河水域出现成群疑似走失麻鸭",
+    "description": "5 月 29 日中午，市民在武汉长江新区幸福湾朱家河水域发现成群疑似走失麻鸭，并拍下较清晰画面，这是当前最强公开锚点。",
+    "latitude": 30.650909,
+    "longitude": 114.358413,
+    "status": "verified",
+    "visibility": "published",
+    "event_time": "2026-05-29T12:00:00.000Z",
+    "location_text": "武汉长江新区幸福湾朱家河水域",
+    "point_type": "duck_sighting",
+    "news": [
+      {
+        "news_id": "news_evt_duck_happy_bay_01",
+        "source_name": "新华社公开报道",
+        "url": "https://news.china.com/socialgd/10000169/20260601/49525063.html",
+        "published_at": "2026-05-29T13:30:00.000Z",
+        "summary": "市民视频提供较强位置线索，后台可继续补充现场核验或二次报道。"
+      }
+    ],
+    "created_at": "2026-06-01T00:00:00Z",
+    "updated_at": "2026-06-02T12:25:47Z"
+  },
+  {
+    "point_id": "evt_duck_bridge_backwater",
+    "title": "桥墩背水区被列入中优先搜索区",
+    "description": "鸭群更可能在水流变缓且有遮蔽的桥墩背水区、码头背风水面停留，因此这一带被列入中优先搜索范围。",
+    "latitude": 30.397161,
+    "longitude": 114.8917,
+    "status": "unverified",
+    "visibility": "published",
+    "event_time": "2026-05-29T10:00:00.000Z",
+    "location_text": "长江沿岸桥墩背水区",
+    "point_type": "suspected_area",
+    "news": [
+      {
+        "news_id": "news_evt_duck_bridge_backwater_01",
+        "source_name": "地形与水文推理",
+        "url": "https://hb.ifeng.com/c/8tWjg7Wi3z5",
+        "published_at": "2026-05-29T16:10:00.000Z",
+        "summary": "基于水流速度和遮蔽条件推断，桥墩背水区适合进行中优先级巡查。"
+      }
+    ],
+    "created_at": "2026-06-01T00:00:00Z",
+    "updated_at": "2026-06-02T12:28:27Z"
+  },
+  {
+    "point_id": "evt_duck_reed_bed",
+    "title": "入江口附近芦苇荡被标记为高优先疑似滞留区",
+    "description": "结合洪水路径、回水地形和业内判断，府澴河入江口附近的芦苇荡与浅滩属于高概率滞留区，适合优先排查。",
+    "latitude": 30.709962,
+    "longitude": 114.554419,
+    "status": "unverified",
+    "visibility": "hidden",
+    "event_time": "2026-05-29T08:00:00.000Z",
+    "location_text": "府澴河入江口回水芦苇区",
+    "point_type": "suspected_area",
+    "news": [
+      {
+        "news_id": "news_evt_duck_reed_bed_01",
+        "source_name": "遥感推理备注",
+        "url": "https://hb.ifeng.com/c/8tWjg7Wi3z5",
+        "published_at": "2026-05-29T16:00:00.000Z",
+        "summary": "结合河口回水和芦苇遮蔽条件，该区域被列为优先排查范围。"
+      }
+    ],
+    "created_at": "2026-06-01T00:00:00Z",
+    "updated_at": "2026-06-02T12:24:34Z"
+  },
+  {
+    "point_id": "evt_duck_origin",
+    "title": "武汉暴雨致 2 万余只麻鸭被洪水冲散",
+    "description": "5 月 26 日凌晨，武汉暴雨导致府澴河水位暴涨，黄腊利养殖点大量麻鸭被洪水卷走，这是整张线索地图的事件起点。",
+    "latitude": 30.751278,
+    "longitude": 114.181582,
+    "status": "verified",
+    "visibility": "published",
+    "event_time": "2026-05-26T01:30:00.000Z",
+    "location_text": "武汉府澴河沿岸养殖点",
+    "point_type": "duck_origin",
+    "news": [
+      {
+        "news_id": "news_evt_duck_origin_01",
+        "source_name": "新华社公开报道",
+        "url": "https://www.news.cn/politics/20260531/ee86b197bf3942cba6358df4f5a78ffd/c.html",
+        "published_at": "2026-05-26T09:00:00.000Z",
+        "summary": "暴雨和水位上涨导致养殖点麻鸭被洪水冲散，是后续线索追踪的起点。"
+      }
+    ],
+    "created_at": "2026-06-01T00:00:00Z",
+    "updated_at": "2026-06-02T12:27:36Z"
+  }
+]

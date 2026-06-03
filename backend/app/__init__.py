@@ -1,0 +1,2 @@
+"""Duck-Search backend package."""
+

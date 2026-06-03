@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>寻鸭地图后台 · Duck-Search</title>
+<link rel="stylesheet" href="/vendor/leaflet/leaflet.css">
+<script src="/vendor/leaflet/leaflet.js"></script>
+<style>
+:root{
+  --yellow:#F5C842;--yellow-light:#FFF8CC;--yellow-pale:#FFFBEF;--yellow-dark:#C9960E;
+  --orange:#F08030;--brown:#5C3D1E;--cream:#FFFBEF;--white:#FFFFFF;
+  --green:#1D9E75;--blue:#2E7FCC;--purple:#7F77DD;--red:#D85A30;
+  --text:#2C1A0E;--text-soft:#7A5C3A;--border:#E8D080;--shadow:rgba(92,61,30,0.12);
+}
+*{box-sizing:border-box}body{margin:0;background:var(--cream);color:var(--text);font-family:"Noto Serif SC","Microsoft YaHei",serif;line-height:1.6}
+button,input,select,textarea{font:inherit}button{cursor:pointer}
+.topbar{position:sticky;top:0;z-index:20;height:58px;background:var(--yellow);border-bottom:3px solid var(--brown);display:flex;align-items:center;justify-content:space-between;padding:0 20px;box-shadow:0 2px 18px var(--shadow)}
+.brand{font-size:1.1rem;font-weight:800;color:var(--brown);text-decoration:none}.brand span{font-size:1.4rem;margin-right:6px}
+.top-actions{display:flex;gap:8px;align-items:center}.pill{border:2px solid var(--brown);border-radius:999px;background:var(--white);color:var(--brown);padding:5px 11px;font-size:.78rem;font-weight:700}
+.btn{border:2px solid var(--brown);border-radius:8px;background:var(--yellow);color:var(--brown);min-height:34px;padding:0 12px;font-weight:800;box-shadow:2px 2px 0 var(--yellow-dark)}
+.btn.primary{background:var(--orange);color:#fff}.btn.green{background:var(--green);color:#fff}.btn.red{background:var(--red);color:#fff}.btn.ghost{background:var(--white);box-shadow:none}.btn:disabled{opacity:.58;cursor:not-allowed}
+.page{width:min(1500px,calc(100vw - 28px));margin:18px auto 36px}
+.login{width:min(480px,calc(100vw - 28px));margin:80px auto;background:var(--white);border:3px solid var(--border);border-radius:14px;padding:24px;box-shadow:6px 6px 0 var(--yellow-dark)}
+.login h1,.panel h2,.form-head h2{margin:0;color:var(--brown)}.login p{color:var(--text-soft)}
+.login form{display:grid;gap:10px;margin-top:16px}.login input{min-height:40px;border:2px solid var(--border);border-radius:8px;padding:0 10px;background:var(--yellow-pale)}
+.grid{display:grid;grid-template-columns:330px 360px minmax(0,1fr);gap:14px;align-items:start}
+.panel{background:var(--white);border:2px solid var(--border);border-radius:14px;padding:14px;box-shadow:4px 4px 0 var(--yellow-light);min-width:0}
+.panel-head{display:flex;align-items:center;justify-content:space-between;gap:10px;margin-bottom:10px}.panel-head small{color:var(--text-soft)}
+.list{display:grid;gap:8px;max-height:calc(100vh - 180px);overflow:auto;padding-right:4px}
+.item{border:2px solid var(--border);border-radius:10px;background:var(--yellow-pale);padding:10px;text-align:left;color:var(--text)}
+.item.active{border-color:var(--brown);background:var(--yellow-light)}.item strong{display:block;color:var(--brown);line-height:1.35}.item small{display:block;color:var(--text-soft);margin-top:3px}
+.badge{display:inline-flex;align-items:center;border-radius:999px;padding:2px 8px;font-size:.7rem;font-weight:800;background:var(--yellow-light);color:var(--brown);margin-top:6px}
+.badge.published{background:#E4F7F0;color:#0F6E56}.badge.draft{background:#FFF3B0;color:#985C08}.badge.hidden,.badge.rejected{background:#FAECE7;color:#993C1D}.badge.converted{background:#E6F1FB;color:#185FA5}
+#admin-map{height:360px;border:3px solid var(--brown);border-radius:14px;overflow:hidden;box-shadow:4px 4px 0 var(--yellow-dark);background:#e6f1fb}
+.form-card{display:grid;gap:12px;margin-top:14px}.form-head{display:flex;justify-content:space-between;align-items:flex-start;gap:10px}.form-actions{display:flex;gap:8px;flex-wrap:wrap;justify-content:flex-end}
+.form-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.wide{grid-column:1/-1}
+label{display:grid;gap:5px;font-size:.78rem;color:var(--text-soft);font-weight:800}input,select,textarea{width:100%;border:2px solid var(--border);border-radius:8px;background:var(--yellow-pale);color:var(--text);padding:8px 10px;outline:none}input:focus,select:focus,textarea:focus{border-color:var(--yellow-dark);background:var(--white)}textarea{resize:vertical;min-height:90px}
+.news-editor{border:2px solid var(--border);border-radius:8px;background:var(--yellow-pale);padding:10px}.news-head,.news-item-head{display:flex;align-items:center;justify-content:space-between;gap:10px}.news-head h3,.news-item-head h3{margin:0;color:var(--brown);font-size:.95rem}.news-list{display:grid;gap:10px;margin-top:10px}.news-item{border:2px dashed var(--border);border-radius:8px;background:var(--white);padding:10px}.news-item .form-grid{margin-top:8px}.detail{border:2px dashed var(--border);border-radius:10px;background:var(--yellow-pale);padding:10px;color:var(--text-soft);font-size:.82rem;white-space:pre-wrap}.detail b{color:var(--brown)}
+.msg{display:none;border-radius:10px;padding:9px 11px;font-size:.82rem}.msg.show{display:block}.msg.ok{background:#E4F7F0;color:#0F6E56;border:1px solid rgba(29,158,117,.28)}.msg.err{background:#FAECE7;color:#993C1D;border:1px solid rgba(216,90,48,.28)}
+.empty{color:var(--text-soft);font-size:.82rem;border:2px dashed var(--border);border-radius:10px;padding:12px;background:var(--yellow-pale)}
+@media(max-width:1180px){.grid{grid-template-columns:1fr}.list{max-height:360px}.form-grid{grid-template-columns:1fr}.wide{grid-column:auto}}
+</style>
+</head>
+<body>
+<div class="topbar">
+  <a class="brand" href="/"><span>🦆</span>寻鸭地图后台</a>
+  <div class="top-actions" id="top-actions" hidden>
+    <span class="pill" id="session-label">已登录</span>
+    <button class="btn ghost" id="refresh-btn">刷新</button>
+    <button class="btn ghost" id="logout-btn">退出</button>
+  </div>
+</div>
+
+<section class="login" id="login-panel">
+  <h1>后台口令</h1>
+  <p>用于审核公众投稿、编辑点位、拖拽坐标并发布到前台。</p>
+  <form id="login-form">
+    <input id="token-input" type="password" placeholder="输入后台口令" autocomplete="current-password">
+    <button class="btn primary" type="submit">进入后台</button>
+  </form>
+  <p class="msg err" id="login-error"></p>
+</section>
+
+<main class="page" id="admin-page" hidden>
+  <div class="msg" id="global-msg"></div>
+  <div class="grid">
+    <section class="panel">
+      <div class="panel-head">
+        <div><h2>公众投稿</h2><small id="submission-count">0 条</small></div>
+      </div>
+      <div class="list" id="submission-list"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div><h2>后台点位</h2><small id="point-count">0 条</small></div>
+        <button class="btn" id="new-point-btn">新增</button>
+      </div>
+      <label>显示范围
+        <select id="point-filter">
+          <option value="all">全部</option>
+          <option value="published">已发布</option>
+          <option value="draft">草稿</option>
+          <option value="hidden">隐藏</option>
+        </select>
+      </label>
+      <div class="list" id="point-list" style="margin-top:10px"></div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-head">
+        <div><h2>点位编辑</h2><small>拖动地图上的当前点位后保存</small></div>
+      </div>
+      <div id="admin-map"></div>
+      <form class="form-card" id="point-form">
+        <div class="form-head">
+          <div>
+            <h2 id="form-title">新增点位</h2>
+            <small id="form-source-note">直接创建，或从公众投稿载入</small>
+          </div>
+          <div class="form-actions">
+            <button class="btn green" type="submit">保存当前状态</button>
+          </div>
+        </div>
+        <div class="form-grid">
+          <label>标题<input name="title" required maxlength="220"></label>
+          <label>位置文字<input name="location_text"></label>
+          <label>纬度<input name="latitude" required type="number" step="0.000001"></label>
+          <label>经度<input name="longitude" required type="number" step="0.000001"></label>
+          <label>状态
+            <select name="status">
+              <option value="unverified">待核验</option>
+              <option value="verified">已核验</option>
+              <option value="disputed">存疑</option>
+              <option value="false">已排除</option>
+            </select>
+          </label>
+          <label>发布控制
+            <select name="visibility">
+              <option value="draft">草稿</option>
+              <option value="published">已发布</option>
+              <option value="hidden">隐藏</option>
+            </select>
+          </label>
+          <label>类型
+            <select name="point_type">
+              <option value="public_report">公众上报</option>
+              <option value="duck_sighting">目击线索</option>
+              <option value="suspected_area">疑似区域</option>
+              <option value="recovery_progress">回收进展</option>
+              <option value="duck_origin">事件起点</option>
+            </select>
+          </label>
+          <label>时间<input name="event_time" required type="datetime-local"></label>
+          <label class="wide">描述<textarea name="description" required minlength="1" maxlength="5000"></textarea></label>
+          <div class="wide news-editor">
+            <div class="news-head">
+              <h3>新闻内容</h3>
+              <button class="btn ghost" type="button" id="add-news-btn">新增新闻</button>
+            </div>
+            <div class="news-list" id="news-list"></div>
+          </div>
+        </div>
+      </form>
+      <div class="detail" id="submission-detail" style="margin-top:12px">选择一条公众投稿后，可载入到点位表单。</div>
+      <div class="form-actions" style="margin-top:10px">
+        <button class="btn" id="load-submission-btn" disabled>载入投稿到点位表单</button>
+        <button class="btn ghost" id="process-submission-btn" disabled>标记已处理</button>
+        <button class="btn red" id="reject-submission-btn" disabled>驳回投稿</button>
+      </div>
+    </section>
+  </div>
+</main>
+
+<script src="/admin/admin.js"></script>
+</body>
+</html>
